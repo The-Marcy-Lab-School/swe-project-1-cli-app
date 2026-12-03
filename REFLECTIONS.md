@@ -1,6 +1,6 @@
 # Reflections
 
-## Question 1: Share one aspect of building this project you found challenging and how you overcame it.**
+## Question 1: Share one aspect of building this project you found challenging and how you overcame it.
 
 Write your reflection here
 
